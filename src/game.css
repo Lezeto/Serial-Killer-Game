@@ -1,0 +1,62 @@
+.game-container{
+  display:flex;
+  gap:20px;
+  font-family: Arial, sans-serif;
+  color:white;
+  background-color:#1a1a1a;
+  padding:20px;
+}
+
+.left-panel, .right-panel{
+  background-color:#2a2a2a;
+  padding:15px;
+  border-radius:10px;
+  flex:1;
+}
+
+.character-image{
+  width:120px;
+  height:120px;
+  display:block;
+  margin-bottom:10px;
+}
+
+button{
+  margin:5px 0;
+  padding:5px 10px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.inventory-grid{
+  display:grid;
+  grid-template-columns:repeat(4, 60px);
+  gap:5px;
+}
+
+.inventory-slot{
+  width:60px;
+  height:60px;
+  background-color:#444;
+  display:flex;
+  justify-content:center; /* centra horizontal */
+  align-items:center;     /* centra vertical */
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.inventory-slot img{
+  max-width:100%;    /* nunca se sale horizontalmente */
+  max-height:100%;   /* nunca se sale verticalmente */
+  object-fit: contain; /* mantiene proporción y se ve completa */
+}
+
+.reglas, .registro{
+  margin-top:15px;
+  background-color:#333;
+  padding:10px;
+  border-radius:5px;
+  max-height:200px;
+  overflow-y:auto;
+}
